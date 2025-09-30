@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sports News</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f1f1f1;
+      color: #222;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      display: grid;
+      grid-template-rows: auto 1fr;
+      min-height: 100vh;
+    }
+
+
+    header {
+      background: #fff;
+      padding: 12px 24px;
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      align-items: center;
+      gap: 20px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .logo {
+      display: grid;
+      grid-template-columns: 40px auto;
+      align-items: center;
+      margin-left: 14rem;
+      gap: 8px;
+    }
+
+    .logo img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+    }
+
+    .logo-tile {
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .logo-tile span::first-line {
+      font-size: 6rem;
+    }
+
+    .logo-tile .one {
+      color: #e53935;
+    }
+
+    .logo-tile .first-letter {
+      font-size: 1.5rem;
+      font-weight: bold;
+      line-height: 1;
+    }
+
+    .icons {
+      display: grid;
+      grid-auto-flow: column;
+      gap: 10px;
+      justify-content: end;
+      margin-right: 40px;
+    }
+
+    .icon img {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background-color: #ddd;
+    }
+
+    nav {
+      display: grid;
+      grid-auto-flow: column;
+      gap: 14px;
+    }
+
+    .nav-links {
+      padding: 6px 12px;
+      background: #ff9800;
+      color: #fff;
+      border-radius: 16px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      background: #e67e22;
+    }
+
+
+    .hero {
+      color: #fff;
+      display: grid;
+      gap: 20px;
+      height: 90%;
+      padding: 100px 50px;
+      align-content: center;
+      background: linear-gradient(rgba(0, 0, 0, 0.4),
+       rgba(0, 0, 0, 0.5)), url('https://images.pexels.com/photos/274422/pexels-photo-274422.jpeg') no-repeat center/cover;
+       align-content: center;
+    }
+
+    .home {
+      border: none;
+      background-color: orange;
+      color: #fff;
+      border-radius: 10px;
+      font-size: 15px;
+      padding: 5px 12px;
+      width: fit-content;
+    }
+
+    .read-more {
+      border: none;
+      border-radius: 5px;
+      background-color: red;
+      color: #fff;
+      padding: 12px 16px;
+      cursor: pointer;
+      width: fit-content;
+    }
+
+    h1 {
+      font-size: 2rem;
+      color: #fff;
+    }
+
+    p {
+      max-width: 600px;
+      font-size: 1.2rem;
+      line-height: 1.6rem;
+      font-weight: 500;
+      color: #fff;
+    }
+
+    .editor-picks {
+      /* padding: 40px;
+      background: #fff; 
+      max-width: 1200px; */
+      justify-content: center;
+      margin:auto; 
+      margin-bottom: 40rem;
+    } 
+
+    .editor-picks h2 {
+      font-size: 1.6rem;
+      font-weight: bold;
+      margin-bottom: 30px;
+      text-transform: uppercase;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .card {
+      display: grid;
+      gap: 12px;
+      background: #fff;
+      border: 1px solid #4948483b;
+      border-radius: 4px;
+      padding: 16px;
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+
+    }
+
+    .card h3 {
+      font-size: 1rem;
+      font-weight: bold;
+      color: #111;
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      line-height: 1.4rem;
+      color: #444;
+    }
+
+
+    .card-large {
+      grid-column: span 2;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+    }
+
+    .card-large img {
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+    }
+
+    .card-large.reverse {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .card-large.reverse .content {
+      order: -1;
+    }
+
+    .content {
+      display: grid;
+      gap: 10px;
+    }
+
+    .tag {
+      font-size: 0.75rem;
+      font-weight: bold;
+      color: #fff;
+      padding: 3px 8px;
+      border-radius: 3px;
+      margin-bottom: 8px;
+      width: fit-content;
+    }
+
+    .tag.sports {
+      background: orange;
+    }
+
+    .tag.technology {
+      background: #2196f3;
+    }
+
+    .tag.entertainment {
+      background: purple;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <img src="https://i.pinimg.com/736x/40/8e/83/408e83b458800ab525bfa48cb0dd3c2e.jpg" alt="logo image">
+        <span class="logo-tile">
+          <span class="first-letter">S</span>ports <span class="one">News</span>
+        </span>
+
+      </div>
+
+      <div class="icons">
+        <div class="icon">
+          <img src="https://i.pinimg.com/1200x/09/24/13/092413066ecd6b78fbba830abb1dc10e.jpg" alt="Facebook">
+        </div>
+        <div class="icon">
+          <img src="https://i.pinimg.com/736x/05/f6/23/05f623c1a04116fe7f220eebbace969f.jpg" alt="Twitter">
+        </div>
+        <div class="icon">
+          <img src="https://i.pinimg.com/736x/8c/50/89/8c50893f510ae4bf4a0094d71d8fa674.jpg" alt="Instagram">
+        </div>
+        <div class="icon">
+          <img src="https://i.pinimg.com/1200x/e7/f7/a8/e7f7a86875dff497dc6ac8dc2e64daf6.jpg" alt="YouTube">
+        </div>
+      </div>
+
+      <nav>
+        <a href="#" class="nav-links">Home</a>
+        <a href="#">About</a>
+      </nav>
+    </header>
+    <section class="hero">
+      <button class="home">Sports</button>
+      <h1>Some Sports Articles</h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto quaerat praesentium error eligendi laborum
+        molestias! Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto quaerat praesentium error eligendi
+        laborum molestias!</p>
+      <button class="read-more">Read More</button>
+    </section>
+    <section class="editor-picks">
+      <h2>EDITOR PICKS</h2>
+      <div class="cards">
+        <div class="card card-large">
+          <img src="https://i.pinimg.com/736x/2e/ed/2e/2eed2e82168bbd19201d27fda863a935.jpg" alt="">
+          <div class="content">
+            <span class="tag entertainment">ENTERTAINMENT</span>
+            <h3>Lorem ipsum dolor sit amet.</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Expedita laborum beatae est molestiae.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://i.pinimg.com/736x/6e/95/6b/6e956bb3a9e8eb04450c91614b002fca.jpg" alt="">
+          <span class="tag sports">SPORTS</span>
+          <h3>Lorem ipsum dolor sit amet.</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+
+
+        <div class="card">
+          <img src="https://i.pinimg.com/1200x/2e/23/ec/2e23ec0845a7097a1ae49436ae38fd38.jpg" alt="">
+          <span class="tag technology">TECHNOLOGY</span>
+          <h3>Lorem ipsum dolor sit amet.</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+
+        <div class="card">
+          <img src="https://i.pinimg.com/736x/39/75/90/3975905c61a6dd7aca29be6743876621.jpg" alt="">
+          <span class="tag sports">SPORTS</span>
+          <h3>Lorem ipsum dolor sit amet.</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+
+        <div class="card">
+          <img src="" alt="">
+          <span class="tag technology">TECHNOLOGY</span>
+          <h3>Lorem ipsum dolor sit amet.</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+
+
+        <div class="card card-large reverse">
+          <img src="" alt="">
+          <div class="content">
+            <span class="tag technology">TECHNOLOGY</span>
+            <h3>Lorem ipsum dolor sit amet.</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Expedita laborum beatae est molestiae.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="" alt="spoerts">
+          <span class="tag sports">SPORTS</span>
+          <h3>Lorem ipsum dolor sit amet.</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+
+</html>

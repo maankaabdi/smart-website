@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+          .big-navbar{
+      display: grid;
+      grid-template-columns: 2fr 100px 100px;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 2px;
+      max-width: 70%;
+      background: white;
+      border-bottom: 1px solid grey;
+      gap: 10px;
+      margin: 0 auto;
+
+    }
+    .log{
+      display: grid;
+      grid-auto-flow: column;
+      align-items: center;
+      font-size: 22px;
+      font-weight: bold;
+      color: #333;
+    }
+  .log img{
+    width:20px;
+    /* margin-left: 25rem; */
+    }
+
+    .new {
+      color: red;
+    }
+
+    .social {
+      display: grid;
+      grid-auto-flow: column;
+    }
+
+    .social img {
+      width: 22px;
+      background: #fff;
+
+    }
+
+    .btn {
+      display: grid;
+      grid-auto-flow: column;
+      gap: 15px;
+    }
+
+    .btn button {
+      color: #333;
+      padding: 6px 1px;
+      border-radius: 20px;
+    }
+
+    .home {
+      background-color: orange;
+      color: #fff;
+      border-radius: 10px;
+      font-size: 15px;
+      text-align: center;
+      padding: 5px;
+
+    }
+
+     .containar {
+      max-width: 80%;
+      margin: auto;
+      display: grid;
+      gap: 20px;
+
+    }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 4fr);
+            max-width: 60%;
+            margin: auto;
+            gap: 20px;
+        }
+
+        .cards {
+            border: 2px solid grey;
+            padding: 10px;
+            background: #f4f4f4;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            justify-content: center;
+            align-items: center;
+           
+
+        }
+
+        .cards img {
+            width: 80px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 5rem;
+            width: 200px;
+        }
+
+        .cards h1 {
+            font-size: 12px;
+            margin-bottom: 2rem;
+        }
+
+        .cards p {
+            font-size: 20px;
+            margin-bottom: 2rem;
+            color: grey;
+            line-height: 1, 2rem;
+        }
+
+        .big-card {
+            grid-column: span 2;
+            border: 2px solid grey;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 2px 2px 2px grey;
+            padding: 10px;
+           
+        }
+        .row-3{
+            grid-column: span 2;
+        }
+    </style>
+</head>
+
+<body>
+      <nav class="big-navbar">
+    <div class="log">
+      <img src="./1950591.png" alt="">
+    <h1> sports- <span class="new">news</span> </h1>
+    </div>
+   <div class="social">
+    <img src="/1384005.png" alt="facebook">
+    <img src="./733635.png" alt="tiwiter">
+    <img src="3955024.png" alt="instgram">
+    <img src="3669688.png" alt="youtube">
+ </div> 
+ <div class="btn">
+  <button class="home">home</button>
+  <button>about</button>
+ </div>  
+</nav>
+  <div class="containar">
+<div class="header">
+  <span class="home">sports</span>
+  <h1>some sports articles</h1>
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto quaerat praesentium error eligendi laborum molestias!</p>
+  <button class="read-more">read-more</button>
+</div>
+    <div class="grid">
+        <div class="big-card">
+            <img src="./8299255.png" alt="">
+            <h1>lorem ipsm dolor inset</h1>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laboriosam, minus.</p>
+        </div>
+        <div class="cards">
+            <img src="./8299255.png" alt="">
+            <h1>lorem ipsm dolor inset</h1>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laboriosam, minus.</p>
+        </div>
+        <!-- row 2 -->
+        <div class="cards">
+            <img src="./8299255.png" alt="">
+            <h1>lorem ipsm dolor inset</h1>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laboriosam, minus.</p>
+        </div>
+        <div class="cards">
+            <img src="./8299255.png" alt="">
+            <h1>lorem ipsm dolor inset</h1>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laboriosam, minus.</p>
+        </div>
+        <div class="cards">
+            <img src="./8299255.png" alt="">
+            <h1>lorem ipsm dolor inset</h1>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laboriosam, minus.</p>
+        </div>
+        <!-- rowe -->
+        <div class="cards ">
+          <img src="./8299255.png" alt="">
+            <h1>lorem ipsm dolor inset</h1>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laboriosam, minus.</p>
+        </div>
+        <div class="cards row-3">
+            <img src="./8299255.png" alt="">
+            <h1>lorem ipsm dolor inset</h1>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laboriosam, minus.</p>
+        </div>
+        <!-- <div class="cards">
+            <img src="./8299255.png" alt="">
+            <h1>lorem ipsm dolor inset</h1>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laboriosam, minus.</p>
+        </div> -->
+      
+    </div>
+
+    </div>
+</body>
+
+</html>

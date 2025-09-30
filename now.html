@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sports website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="./Assets/soccer-ball.png" />
+    <link rel="stylesheet" href="Style.css" />
+    <style>
+        *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+      font-family: "Poppins", sans-serif;
+
+}
+
+.container{
+    width: 75%;
+    margin:auto;
+}
+
+.sports{
+    border: none;
+    outline: none;
+    background-color: orange;
+    padding: .5rem ;
+    color: white;
+    font-size: 1rem;
+    font-weight: 400;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    display: inline-block;
+}
+
+img{
+    max-width: 350px;
+}
+nav{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    padding: 1rem;
+}
+nav .logo{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+nav .logo img{
+    width: 30px;
+}
+nav .logo h2{
+    font-size: 1.6rem;
+    font-weight: 450;
+}
+
+nav .logo h2 span{
+    color: brown;
+}
+nav .social-meadia-icons img{
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+}
+nav .menus ul li{
+    display: inline-block;
+}
+
+nav .menus ul li{
+    list-style: none;
+}
+nav .menus ul li a{
+    text-decoration: none;
+    margin-right: 10px;
+    color: gray;
+    font-size: 18px;
+    font-weight: 400;
+    padding: .4rem .6rem ;
+
+}
+nav .menus ul li a:hover{
+    background-color: #d4d4d43f;
+    border-radius: 50%;
+}
+
+/* her-section */
+
+.her-section{
+    background-image: url('./');
+    background-size: cover;
+    background-position: center;
+    height: 55vh;
+}
+.her-section .hero-con{
+    background-color: #0303037e;
+    height: 55vh;
+
+}
+
+.her-section .hero-con .hero{
+    padding-top: 6rem;
+    color: white;
+
+}
+
+.her-section .hero-con .hero h3{
+    font-size: 1.6rem;
+}
+.her-section .hero-con .hero p{
+    width: 50%;
+    font-size: 1rem;
+}
+.her-section .hero-con .hero .read-more{
+    outline: none;
+    border: none;
+    background-color: brown;
+    color: white;
+    padding: .5rem 1rem;
+    font-size: 1.2rem;
+    margin-top: 15px;
+}
+
+/* articles */
+.article-con{
+    margin: 5rem auto;
+}
+.article-con h3{
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+.articles{
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 15px;
+}
+.articles .article-1 img{
+    width: 400px;
+    border-radius: 10px;
+}
+.articles .article-1 {
+    display: grid;
+    grid-template-columns: repeat(2,2fr);
+    background-color: white;
+    box-shadow: 4px 4px 10px #5c5c5c34;
+    padding: 1rem;
+    border-radius: 10px;
+    grid-row: 1/1;
+    grid-column: 1 /4;
+}
+.article-1 .article-info .title{
+    background-color: rgb(81, 0, 128);
+    padding: .5rem ;
+    display: inline-block;
+    border-radius: 20px;
+    color: white;
+    font-size: 1rem;
+    font-weight: 400;
+}
+.article-1 .article-info a{
+  text-decoration: none;
+    display: block;
+    font-weight: 500;
+    font-size: 20px;
+    color: #222121;
+    margin-top: 10px;
+}
+.artcile-2{
+    background-color: #1f1e1e;
+    padding: 1rem;
+    color: white;
+    border-radius: 10px;
+    grid-column: 4 /6;
+}
+.artcile-2 a{
+    color: white;
+    text-decoration: none;
+    display: block;
+    font-weight: 500;
+    font-size: 18px;
+}
+.artcile-2 p{
+    margin-top: 10px;
+}
+
+.article-3 {
+    grid-row: 2 /2 ;
+    grid-column: 1 /2;
+}
+
+.article-4{
+    grid-row: 2/ 2 ;
+    grid-column: 3 /4;
+}
+.article-5{
+    grid-column: 5 /6;
+    grid-row: 2/2;
+}
+
+.article-3 .article-image img{
+    width: 400px;
+}
+  .footer{
+    display: grid;
+    grid-template-columns: repeat(4,2fr);
+    max-width: 85%;
+    margin: auto;
+    background-color: rgb(99, 89, 89);
+    gap: 20px;
+    margin-top: 1rem;
+  }
+  .cards-footer{
+    text-align: center;
+    padding: 10px;
+     color: #fff;
+        justify-content: center;
+    align-items: center;
+  }
+  .cards-footer h2{
+    font-size: 2rem;
+    font-weight: 500;
+    margin-top: 2rem;
+    text-align: center;
+  }
+  .cards-footer p{
+    font-size: 1.5rem;
+    line-height: 1.5rem;
+    margin-top: 3rem;
+    text-align: center;
+    width: 300px;
+    margin-left: 5rem;
+  }
+  .cards-footer input{
+    display: block;
+    width: 200px;
+    margin-top: 2rem;
+    background: #fff;
+    text-align: center;
+     margin-left: 7rem;
+     font-weight: 500;
+  }
+   .cards-footer.subscribe {
+    background-color: #e53935;
+    width: 200px;
+    
+  }
+  .last-footer{
+    text-align: center;
+    font-size: .9rem;
+    justify-content: end;
+    background-color: #ddd;
+    width: 200px;
+  }
+  .join-now{
+    width: 25%;
+    padding: 5px;
+    background-color: rgb(238, 162, 22);
+    color: #fff;
+    font-size: 20px;
+    margin-top: 1rem;
+    text-align: center;
+    cursor: pointer;
+    border: 2px solid rgb(195, 192, 192);
+  }
+  .cards-footer span{
+    color: orange;
+    font-size: 2rem;
+  }
+    </style>
+  </head>
+  <body>
+    <!-- navbar -->
+    <nav class="container">
+      <!-- logo -->
+      <div class="logo">
+        <img src="./1950591.png" alt="logo-img" />
+        <h2>Sports-<span>News</span></h2>
+      </div>
+      <!-- social media icons -->
+      <div class="social-meadia-icons">
+        <img src="./1384005.png" alt="facebook" />
+        <img src="./733635.png" alt="twitter" />
+        <img src="./3955024.png" alt="instagram" />
+        <img src="./3669688.png" alt="youtube" />
+      </div>
+
+      <!-- menu Links -->
+      <div class="menus">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="./About.html">About</a></li>
+        </ul>
+      </div>
+    </nav>
+    <!-- hero -->
+
+    <section class="her-section">
+      <div class="hero-con">
+        <div class="hero container">
+          <button class="sports">Sports</button>
+          <h3>Some Sports Article</h3>
+          <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Molestias
+            nulla doloremque consequatur, voluptates excepturi inventore
+            provident est dolore cumque. Eaque ipsam voluptatum laudantium error
+            molestiae eos porro similique, expedita adipisci?
+          </p>
+          <button class="read-more">Read-More</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- articles -->
+     <section class="container">
+        <div class="article-con">
+            <h3>Editor Picks</h3>
+            <div class="articles">
+                <div class="article-1">
+                    <div class="article-image">
+                        <img src="https://sportsnews-website.netlify.app/Imges/entertaiment.jpeg" alt="article-image">
+                    </div>
+                    <div class="article-info">
+                            <h2 class="title">Entertaiment</h2>
+                            <a href="#">Lorem ipsum dolor sit amet.</a>
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolorum quia corporis expedita laborum beatae est molestiae. Eaque ipsam voluptate architecto!</p>
+                    </div>
+                </div>
+                <div class="artcile-2 ">
+                    <div class="article-info">
+                            <h2 class="sports">Sports</h2>
+                            <a href="#">Lorem ipsum dolor sit amet.</a>
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolorum quia corporis expedita laborum beatae est molestiae. Eaque ipsam voluptate architecto!</p>
+                    </div>
+                </div>
+                <div class="article-3">
+                    <div class="article-image">
+                        <img src="https://sportsnews-website.netlify.app/Imges/entertaiment.jpeg" alt="article-image">
+                    </div>
+                    <div class="article-info">
+                            <h2 class="title">Entertaiment</h2>
+                            <a href="#">Lorem ipsum dolor sit amet.</a>
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolorum quia corporis expedita laborum beatae est molestiae. Eaque ipsam voluptate architecto!</p>
+                    </div>
+                </div>
+                 <div class="article-4">
+                    <div class="article-image">
+                        <img src="https://sportsnews-website.netlify.app/Imges/entertaiment.jpeg" alt="article-image">
+                    </div>
+                    <div class="article-info">
+                            <h2 class="title">Entertaiment</h2>
+                            <a href="#">Lorem ipsum dolor sit amet.</a>
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolorum quia corporis expedita laborum beatae est molestiae. Eaque ipsam voluptate architecto!</p>
+                    </div>
+                </div>
+                 <div class="article-5">
+                    <div class="article-image">
+                        <img src="https://sportsnews-website.netlify.app/Imges/entertaiment.jpeg" alt="article-image">
+                    </div>
+                    <div class="article-info">
+                            <h2 class="title">Entertaiment</h2>
+                            <a href="#">Lorem ipsum dolor sit amet.</a>
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolorum quia corporis expedita laborum beatae est molestiae. Eaque ipsam voluptate architecto!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+     </section>
+         <!-- footer -->
+     <div class="footer">
+       <div class="cards-footer">
+        <h2>sporets-<span>news</span></h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos quas doloribus distinctio repellat architecto. Veniam.</p>
+       </div>
+        <div class="cards-footer">
+        <h2>email</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos quas doloribus distinctio repellat architecto. Veniam.</p>
+        <form>
+          <input type="text" placeholder="enter email">
+          <input type="text" placeholder="subscribe" class="subscribe">
+        </form>
+       </div>
+       <div class="cards-footer">
+        <h2> stilinks</h2>
+        <p>hepl & support</p><hr>
+        <p>privacy police</p> <hr>
+        <p>about us</p><hr>
+        <p>contect</p><hr>
+       </div>
+       <div class="cards-footer">
+         <h2>join our clup</h2>
+         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolores, possimus. Suscipit, placeat quisquam? Reprehenderit, vel.</p>
+         <button class="join-now">joon now</button>
+       </div>
+     <footer class="last-footer">
+           &copy; copyright 2019,all right reserved
+     </footer>
+     </div>
+  </body>
+</html>
